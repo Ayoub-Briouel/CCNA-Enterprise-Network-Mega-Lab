@@ -37,7 +37,7 @@ The original topology and requirements are from **Jeremy's IT Lab**. My contribu
 
 CSW1 has **six OSPF neighbors in the FULL state** across the backbone.
 
-![OSPF neighbors](screenshots/3-ospf-meighbors.png)
+![OSPF neighbors](screenshots/3-ospf-neighbors.png)
 
 The routing table shows OSPF-learned paths toward both offices.
 
@@ -55,7 +55,7 @@ The Office A distribution EtherChannel shows **Po1(SU)** and bundled physical me
 
 ### VLAN segmentation
 
-![VLANs configured on DSW-A1](screenshots/7-VLAN-Segmenttion.png)
+![VLANs configured on DSW-A1](screenshots/7-VLAN-Segmentation.png)
 
 ### Static NAT and dynamic PAT
 
